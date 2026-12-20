@@ -1,0 +1,30 @@
+{
+  "id": "hydrogen-h01-day",
+  "label": "Hydrogen H-01 · 氢",
+  "mode": "light",
+  "seeds": {
+    "background": "#ffffff",
+    "foreground": "#111827",
+    "primary": "#2563eb",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1f2937",
+    "sidebar": "#f8f9fb",
+    "card": "#ffffff",
+    "border": "#00000014",
+    "cardBorder": "#0000001a",
+    "link": "#2563eb"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/hydrogen-h01-day_live.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hydrogen-h01-day_live.svg",
+      "rendering": "auto",
+      "opacity": 0.22
+    }
+  }
+}

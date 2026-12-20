@@ -1,0 +1,30 @@
+{
+  "id": "turing-suprematism-light",
+  "label": "图灵完备 · Gemini",
+  "mode": "light",
+  "seeds": {
+    "background": "#ffffff",
+    "foreground": "#111827",
+    "primary": "#2563eb",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1f2937",
+    "sidebar": "#f8f9fb",
+    "card": "#ffffff",
+    "border": "#00000014",
+    "cardBorder": "#0000001a",
+    "link": "#2563eb"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/turing-suprematism-light_live.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/turing-suprematism-light_live.svg",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
