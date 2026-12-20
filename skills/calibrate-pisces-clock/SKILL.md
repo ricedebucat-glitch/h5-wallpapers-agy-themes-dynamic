@@ -1,6 +1,6 @@
 ---
 name: calibrate-pisces-clock
-description: Calibrate the 60fps Haute-Horlogerie Astrolabe Clock in the `双鱼座 · DeepSeek V4` (pisces-deepseek) dynamic theme to the user's exact local system time (hour/minute/second hands, cartouche HH:MM, and date). Trigger whenever the user asks to calibrate, sync, or set the Pisces / 双鱼座 clock time.
+description: Calibrate the 60fps mechanical clocks in `h5-wallpapers-dynamic` — both `双鱼座 · DeepSeek V4` (hour/minute/second astrolabe hands, cartouche HH:MM, and date) and `Carbon C-06` Graphite/Diamond (60-second hex sweep dial) — to the user's exact local system time. Trigger whenever the user asks to calibrate, sync, or set the Pisces / Carbon / 动态壁纸 clock time.
 ---
 
 # Calibrate Pisces Astrolabe Clock (`双鱼座 · DeepSeek V4`)
