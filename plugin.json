@@ -1,10 +1,11 @@
 {
   "name": "h5-wallpapers-dynamic",
   "displayName": "H5 Wallpapers · 构成主义与星盘动态主题包 (9 Themes)",
-  "version": "1.2.0",
-  "description": "8 native 60fps pure-vector CSS-animated Constructivist themes for Google Antigravity (Turing Complete, Carbon C-06, Hydrogen H-01, Gemini Neon 200BPM, Argon), adapted from ricedebucat-glitch/h5-wallpapers.",
+  "version": "1.2.1",
+  "description": "9 native 60fps pure-vector CSS-animated themes for Google Antigravity (Turing Complete, Carbon C-06, Hydrogen H-01, Gemini Neon 200BPM, Argon, and Pisces Haute-Horlogerie Astrolabe Clock with one-click clock calibration skill), adapted from ricedebucat-glitch/h5-wallpapers.",
   "suggestedPrompts": [
-    "同步最新的 H5 Wallpapers · 构成主义动态主题包 (8 Themes) 更新",
-    "列出 H5 Wallpapers · 构成主义动态主题包 (8 Themes) 里的全部主题"
+    "校准双鱼座星盘时钟到当前时间",
+    "同步最新的 H5 Wallpapers 动态主题包更新",
+    "列出 H5 Wallpapers 动态主题包里的全部 9 套主题"
   ]
 }
