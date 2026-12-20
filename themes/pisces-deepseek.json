@@ -1,0 +1,30 @@
+{
+  "id": "pisces-deepseek",
+  "label": "双鱼座 · DeepSeek V4",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1117",
+    "foreground": "#f3f4f6",
+    "primary": "#60a5fa",
+    "primaryForeground": "#0b0f17",
+    "codeForeground": "#e5e7eb",
+    "sidebar": "#0c0e13",
+    "card": "#161922",
+    "border": "#ffffff1a",
+    "cardBorder": "#ffffff22",
+    "link": "#60a5fa"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/pisces-deepseek_live.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/pisces-deepseek_live.svg",
+      "rendering": "auto",
+      "opacity": 0.34
+    }
+  }
+}
